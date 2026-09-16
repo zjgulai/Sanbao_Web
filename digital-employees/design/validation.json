@@ -1,0 +1,28 @@
+{
+  "expectedEmployees": 50,
+  "sourceSheets": 50,
+  "pngFiles": 100,
+  "webpFiles": 700,
+  "themes": [
+    "dark",
+    "light"
+  ],
+  "webpSizes": [
+    32,
+    48,
+    64,
+    80,
+    128,
+    256,
+    512
+  ],
+  "duplicatePngHashes": [],
+  "missing": [],
+  "sourceDimensions": {
+    "1774x887": 50
+  },
+  "nativePngDimensions": {
+    "887x887": 100
+  },
+  "verificationScope": "File integrity, dimensions, complete ID mapping, byte uniqueness and source split integrity. Visual review recorded separately. No browser rendering claim."
+}
