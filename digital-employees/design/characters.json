@@ -948,5 +948,43 @@
       "light": "#e1ece7"
     },
     "identityReference": null
+  },
+  {
+    "ordinal": 51,
+    "id": "AGT-051",
+    "name": "BoBo",
+    "job": "管理员",
+    "count": null,
+    "deliver": "工作区配置、成员管理与变更记录",
+    "plane": "数据与 Agent 平台",
+    "domain": "数据与 AI 运行",
+    "appearance": "East Asian woman, age 26, fresh youthful softly rounded face, clear normal-sized dark-brown eyes, light chestnut-brown bob just below the ears with softly flicked tips, no glasses, light gray-blue collarless cardigan over a white crewneck T-shirt, warm confident small closed-lip smile.",
+    "poseKey": "frontal",
+    "pose": "Torso and head face front. Keep the head perfectly UPRIGHT, ZERO sideways tilt, eyes horizontally level. Relaxed shoulders, warm direct gaze.",
+    "palette": {
+      "name": "pearl-gray",
+      "dark": "#728191",
+      "light": "#e5e9ef"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 52,
+    "id": "AGT-052",
+    "name": "筑程",
+    "job": "全栈工程师",
+    "count": null,
+    "deliver": "可运行应用、测试报告与部署交付包",
+    "plane": "数据与 Agent 平台",
+    "domain": "数据与 AI 运行",
+    "appearance": "East Asian man, age 25, fresh youthful softly square face, clear normal-sized brown eyes, close-cropped textured black hair, thin rectangular titanium eyeglasses, light teal-gray-blue casual overshirt over a white crewneck T-shirt, restrained friendly smile with a little teeth, clean-shaven.",
+    "poseKey": "shoulders-right",
+    "pose": "Torso and shoulders turn 15 degrees toward viewer right, head faces the viewer directly. Head perfectly vertical, zero sideways roll, eyes level; attentive direct gaze.",
+    "palette": {
+      "name": "teal",
+      "dark": "#627f8a",
+      "light": "#deedf0"
+    },
+    "identityReference": null
   }
 ]

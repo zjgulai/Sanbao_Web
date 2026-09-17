@@ -1,11 +1,11 @@
 # WorldPilot
 
-WorldPilot 官网、50 位数字员工头像素材与 WP Logo 设计资源。
+WorldPilot 官网、52 位数字员工头像素材与 WP Logo 设计资源。
 
 ## 仓库结构
 
 - `website/`：可直接打开和静态部署的官网，以及可编辑源代码。
-- `digital-employees/`：50 位数字员工的明暗主题头像、尺寸变体、清单和接入示例。
+- `digital-employees/`：52 位数字员工的明暗主题头像、尺寸变体、清单和接入示例。
 - `brand/logo/`：WP Logo 的 SVG、PNG、应用图标、设计源文件和接入示例。
 
 ## 官网构建
