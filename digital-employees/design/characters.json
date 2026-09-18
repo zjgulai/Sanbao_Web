@@ -986,5 +986,955 @@
       "light": "#deedf0"
     },
     "identityReference": null
+  },
+  {
+    "ordinal": 53,
+    "id": "AGT-053",
+    "name": "启澄",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "East Asian man, age26, youthful gently oblong rectangular face noticeably longer than wide, softly squared rounded jaw rather than taperedV, slightly high cheekbones, narrow warm-brown MONOLID eyes with short straight lid lines, broad gently straight eyebrows, medium-wide straight nose and understated compact lips. Black hair is a neat SHORT LOW-VOLUME side-part crop with tapered sides, exposing most of a wider forehead; absolutely NO long fringe, NO voluminous K-pop haircut, NO curly hair. Clean-shaven, no glasses. Soft slate-blue unstructured casual blazer over ivory crewneck knit. Calm confident closed-lip smile, natural adult cheeks without wrinkles.",
+    "poseKey": "frontal",
+    "pose": "Upright frontal head-and-shoulders portrait, head facing the viewer, shoulders level, neck vertical and eye line horizontal. ZERO sideways head roll; no leaning. Natural direct gaze.",
+    "palette": {
+      "name": "slate-blue",
+      "dark": "#5b7087",
+      "light": "#dce8f2"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 54,
+    "id": "AGT-054",
+    "name": "闻溪",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "24-year-old East Asian woman with a soft heart-shaped face, fair neutral skin, medium almond brown eyes, softly arched brows, a small straight nose and softly rounded cheeks. Her glossy black chin-length bob curves inward with a deep side part and one ear tucked clear. She wears a sage collarless jacket over a cream round-neck blouse, tiny pearl studs and a relaxed closed-lip smile; no glasses.",
+    "poseKey": "shoulders-left",
+    "pose": "Upright head-and-shoulders portrait with the shoulder line turned 15 degrees toward image-left and the face returned toward the viewer. Head vertical, ZERO sideways head roll, level eye line and relaxed even shoulders. No leaning.",
+    "palette": {
+      "name": "sage",
+      "dark": "#80928b",
+      "light": "#e1ece7"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 55,
+    "id": "AGT-055",
+    "name": "予宁",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "27-year-old East Asian man with a gently square face, light beige skin, small dark almond eyes, dense straight brows, a broad straight nose and a compact jaw. Cropped charcoal-black hair has a lightly tousled crown and short scissor-cut sides. Clean-shaven, wearing thin round gunmetal eyeglasses. A pearl-gray fine-knit polo with an open two-button placket creates a quiet, precise appearance; slight closed-lip smile.",
+    "poseKey": "shoulders-right",
+    "pose": "Upright head-and-shoulders portrait with the shoulder line turned 15 degrees toward image-right and the face returned toward the viewer. Head vertical, ZERO sideways head roll, level eye line and relaxed even shoulders. No leaning.",
+    "palette": {
+      "name": "pearl-gray",
+      "dark": "#728191",
+      "light": "#e5e9ef"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 56,
+    "id": "AGT-056",
+    "name": "昭禾",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "26-year-old East Asian woman with an elongated oval face, warm light skin, normal-sized dark-brown eyes, straight slim eyebrows, a softly rounded nose tip and a delicate chin. Long dark-brown hair is tied into a low ponytail with smooth center-parted front sections. A muted teal V-neck cardigan covers a pale high scoop-neck top. Tiny silver studs; friendly small tooth smile; no glasses.",
+    "poseKey": "yaw-left",
+    "pose": "Upright head-and-shoulders portrait, shoulders nearly frontal and head gently yawed 12 degrees toward image-left, eyes looking naturally toward the viewer. Neck vertical, horizontal eye line, ZERO sideways head roll and no leaning.",
+    "palette": {
+      "name": "teal",
+      "dark": "#627f8a",
+      "light": "#deedf0"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 57,
+    "id": "AGT-057",
+    "name": "沐川",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "23-year-old East Asian man with a broad oval face, light golden skin, dark hooded eyes, straight medium brows, a low-to-medium straight nose bridge and a rounded jaw. Thick near-black hair forms a short rounded crop with a broken fringe well above the eyebrows. Clean-shaven. He wears a dusty lilac crew-neck sweatshirt under a soft charcoal overshirt with the collar open. Fresh, restrained closed-lip smile; no glasses.",
+    "poseKey": "yaw-right",
+    "pose": "Upright head-and-shoulders portrait, shoulders nearly frontal and head gently yawed 12 degrees toward image-right, eyes looking naturally toward the viewer. Neck vertical, horizontal eye line, ZERO sideways head roll and no leaning.",
+    "palette": {
+      "name": "lilac",
+      "dark": "#817187",
+      "light": "#ebe3ee"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 58,
+    "id": "AGT-058",
+    "name": "嘉树",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "28-year-old East Asian woman with a softly angular rectangular face, light olive skin, slim almond brown eyes, defined low-arched brows, a straight medium nose and a neat strong chin. Her dark espresso hair forms a sleek ear-length pixie with a longer side-swept top. A stone-colored notch-lapel blazer frames a cream boat-neck knit. Small gold disk studs and a confident closed-lip smile; no glasses.",
+    "poseKey": "frontal",
+    "pose": "Upright frontal head-and-shoulders portrait, head facing the viewer, shoulders level, neck vertical and eye line horizontal. ZERO sideways head roll; no leaning. Natural direct gaze.",
+    "palette": {
+      "name": "stone",
+      "dark": "#8a8583",
+      "light": "#e8eaed"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 59,
+    "id": "AGT-059",
+    "name": "云舒",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "26-year-old East Asian man with a narrow diamond-shaped face, fair cool skin, slightly upturned dark-brown eyes, fine straight eyebrows, a slim nose and high soft cheekbones. Medium-length black hair is center-parted into subtle curtain waves ending above the ears. Clean-shaven. A pale slate-blue band-collar shirt is buttoned neatly below the throat. A quietly attentive expression with a slight smile; no glasses.",
+    "poseKey": "shoulders-left",
+    "pose": "Upright head-and-shoulders portrait with the shoulder line turned 15 degrees toward image-left and the face returned toward the viewer. Head vertical, ZERO sideways head roll, level eye line and relaxed even shoulders. No leaning.",
+    "palette": {
+      "name": "slate-blue",
+      "dark": "#5b7087",
+      "light": "#dce8f2"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 60,
+    "id": "AGT-060",
+    "name": "景和",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "25-year-old East Asian woman with a round face, warm porcelain skin, gently downturned brown eyes, soft straight brows, a button-like rounded nose and full cheeks. Her shoulder-length dark-brown hair has a light outward flip and airy eyebrow-length bangs. Translucent champagne oval eyeglasses frame normal-sized eyes. She wears a sage knit vest over a white pointed-collar shirt, with a small warm tooth smile.",
+    "poseKey": "shoulders-right",
+    "pose": "Upright head-and-shoulders portrait with the shoulder line turned 15 degrees toward image-right and the face returned toward the viewer. Head vertical, ZERO sideways head roll, level eye line and relaxed even shoulders. No leaning.",
+    "palette": {
+      "name": "sage",
+      "dark": "#80928b",
+      "light": "#e1ece7"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 61,
+    "id": "AGT-061",
+    "name": "林序",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "29-year-old East Asian man with a softly rectangular face, medium warm beige skin, dark almond eyes, thick flat brows, a prominent straight nose and a balanced chin. His black hair is brushed back loosely with a low-volume wave and neatly tapered temples. Clean-shaven. A pearl-gray cardigan with a shallow V neckline layers over a soft white crew-neck shirt. Composed closed-lip expression; no glasses.",
+    "poseKey": "yaw-left",
+    "pose": "Upright head-and-shoulders portrait, shoulders nearly frontal and head gently yawed 12 degrees toward image-left, eyes looking naturally toward the viewer. Neck vertical, horizontal eye line, ZERO sideways head roll and no leaning.",
+    "palette": {
+      "name": "pearl-gray",
+      "dark": "#728191",
+      "light": "#e5e9ef"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 62,
+    "id": "AGT-062",
+    "name": "若谷",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "23-year-old East Asian woman with a delicate oval face, light peach skin, medium dark eyes, gently feathered brows, a petite rounded nose and a short soft chin. A straight black jaw-length bob has a crisp center part and ends just below her ears. She wears a muted teal stand-collar blouse with concealed buttons and tiny silver hoops. Calm, youthful closed-lip smile; no glasses.",
+    "poseKey": "yaw-right",
+    "pose": "Upright head-and-shoulders portrait, shoulders nearly frontal and head gently yawed 12 degrees toward image-right, eyes looking naturally toward the viewer. Neck vertical, horizontal eye line, ZERO sideways head roll and no leaning.",
+    "palette": {
+      "name": "teal",
+      "dark": "#627f8a",
+      "light": "#deedf0"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 63,
+    "id": "AGT-063",
+    "name": "知夏",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "24-year-old East Asian man with a round-to-square face, fair pink-neutral skin, gently hooded brown eyes, medium straight brows, a short broad nose and full cheekbones. His dark chestnut hair is softly wavy on top with a side fringe and close sides. Clean-shaven. He wears a dusty lilac zipped knit cardigan half open over an ivory crew-neck tee. Friendly small tooth smile; no glasses.",
+    "poseKey": "frontal",
+    "pose": "Upright frontal head-and-shoulders portrait, head facing the viewer, shoulders level, neck vertical and eye line horizontal. ZERO sideways head roll; no leaning. Natural direct gaze.",
+    "palette": {
+      "name": "lilac",
+      "dark": "#817187",
+      "light": "#ebe3ee"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 64,
+    "id": "AGT-064",
+    "name": "舒言",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "27-year-old East Asian woman with a long heart-shaped face, warm beige skin, dark almond eyes, slim arched brows, a straight narrow nose and a softly pointed chin. Long black hair falls in smooth loose waves past both shoulders with an off-center part. A stone-gray round-neck jacket has subtle piping over a warm-white scoop-neck blouse. Minimal stud earrings and a gentle closed-lip smile; no glasses.",
+    "poseKey": "shoulders-left",
+    "pose": "Upright head-and-shoulders portrait with the shoulder line turned 15 degrees toward image-left and the face returned toward the viewer. Head vertical, ZERO sideways head roll, level eye line and relaxed even shoulders. No leaning.",
+    "palette": {
+      "name": "stone",
+      "dark": "#8a8583",
+      "light": "#e8eaed"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 65,
+    "id": "AGT-065",
+    "name": "青岑",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "28-year-old East Asian man with an oval face, light olive skin, deep brown monolid eyes, strong straight brows, a broad medium nose and a softly defined jaw. Short black hair has a precise short side part, very low crown volume and full natural hairline. Clean-shaven, with matte dark-slate rectangular eyeglasses. He wears a pale blue mandarin-collar overshirt over a white round-neck knit; calm closed-lip smile.",
+    "poseKey": "shoulders-right",
+    "pose": "Upright head-and-shoulders portrait with the shoulder line turned 15 degrees toward image-right and the face returned toward the viewer. Head vertical, ZERO sideways head roll, level eye line and relaxed even shoulders. No leaning.",
+    "palette": {
+      "name": "slate-blue",
+      "dark": "#5b7087",
+      "light": "#dce8f2"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 66,
+    "id": "AGT-066",
+    "name": "宥安",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "24-year-old East Asian woman with a compact diamond-shaped face, fair neutral skin, medium almond dark eyes, gently angled brows, a small straight nose and prominent but soft cheekbones. Her black hair is gathered in a low bun with a clean side part and one fine temple strand. A sage ribbed mock-neck knit and small oval silver earrings complete a clear, composed look; no glasses.",
+    "poseKey": "yaw-left",
+    "pose": "Upright head-and-shoulders portrait, shoulders nearly frontal and head gently yawed 12 degrees toward image-left, eyes looking naturally toward the viewer. Neck vertical, horizontal eye line, ZERO sideways head roll and no leaning.",
+    "palette": {
+      "name": "sage",
+      "dark": "#80928b",
+      "light": "#e1ece7"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 67,
+    "id": "AGT-067",
+    "name": "星阑",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "25-year-old East Asian man with a heart-shaped face, pale warm skin, dark-brown eyes with gentle epicanthic folds, softly arched brows, a slim rounded nose and a tapered chin. Medium-length chestnut hair has loose natural curls around the forehead and ears. Clean-shaven. He wears a pearl-gray open-collar Oxford shirt with a white undershirt just visible. Relaxed small tooth smile; no glasses.",
+    "poseKey": "yaw-right",
+    "pose": "Upright head-and-shoulders portrait, shoulders nearly frontal and head gently yawed 12 degrees toward image-right, eyes looking naturally toward the viewer. Neck vertical, horizontal eye line, ZERO sideways head roll and no leaning.",
+    "palette": {
+      "name": "pearl-gray",
+      "dark": "#728191",
+      "light": "#e5e9ef"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 68,
+    "id": "AGT-068",
+    "name": "映川",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "29-year-old East Asian woman with a broad oval face, golden beige skin, dark hooded almond eyes, thick straight brows, a medium straight nose and a rounded chin. A dense dark espresso bob reaches her shoulders, with a deep side part and softly waved ends. Her teal blazer frames a cream shallow V-neck blouse. Small brushed-metal studs, poised closed-lip smile; no glasses.",
+    "poseKey": "frontal",
+    "pose": "Upright frontal head-and-shoulders portrait, head facing the viewer, shoulders level, neck vertical and eye line horizontal. ZERO sideways head roll; no leaning. Natural direct gaze.",
+    "palette": {
+      "name": "teal",
+      "dark": "#627f8a",
+      "light": "#deedf0"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 69,
+    "id": "AGT-069",
+    "name": "书砚",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "26-year-old East Asian man with a long softly angular face, light neutral skin, slightly narrow brown eyes, level brows, a long straight nose and a modestly pointed chin. His blue-black hair is closely clipped at the sides with a textured upright top, not spiky. Clean-shaven. A lilac-gray collarless jacket over an ivory crew-neck knit adds understated structure. Neutral attentive expression with softened lips; no glasses.",
+    "poseKey": "shoulders-left",
+    "pose": "Upright head-and-shoulders portrait with the shoulder line turned 15 degrees toward image-left and the face returned toward the viewer. Head vertical, ZERO sideways head roll, level eye line and relaxed even shoulders. No leaning.",
+    "palette": {
+      "name": "lilac",
+      "dark": "#817187",
+      "light": "#ebe3ee"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 70,
+    "id": "AGT-070",
+    "name": "沅芷",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "23-year-old East Asian woman with a soft square face, warm light skin, round-almond dark eyes, straight natural brows, a short nose with a rounded tip and gently padded cheeks. Dark chestnut hair is braided into one low side braid with a soft diagonal fringe. Thin rose-gold round eyeglasses, a stone button-front cardigan and an ivory high scoop-neck shirt; cheerful small tooth smile.",
+    "poseKey": "shoulders-right",
+    "pose": "Upright head-and-shoulders portrait with the shoulder line turned 15 degrees toward image-right and the face returned toward the viewer. Head vertical, ZERO sideways head roll, level eye line and relaxed even shoulders. No leaning.",
+    "palette": {
+      "name": "stone",
+      "dark": "#8a8583",
+      "light": "#e8eaed"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 71,
+    "id": "AGT-071",
+    "name": "时予",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "27-year-old East Asian man with a compact oval face, medium beige skin, deep-set dark almond eyes, short thick brows, a medium-width nose and a firm rounded chin. His near-black hair is a neat cropped Caesar style with a short uneven horizontal fringe. Clean-shaven. A slate-blue knit polo has a structured collar and closed top button. Calm closed-lip expression; no glasses.",
+    "poseKey": "yaw-left",
+    "pose": "Upright head-and-shoulders portrait, shoulders nearly frontal and head gently yawed 12 degrees toward image-left, eyes looking naturally toward the viewer. Neck vertical, horizontal eye line, ZERO sideways head roll and no leaning.",
+    "palette": {
+      "name": "slate-blue",
+      "dark": "#5b7087",
+      "light": "#dce8f2"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 72,
+    "id": "AGT-072",
+    "name": "霁月",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "25-year-old East Asian woman with a long oval face, pale cool skin, softly hooded brown eyes, gently curved brows, a small high-bridged straight nose and a tapered jaw. Her ash-brown shoulder-length hair has loose S-shaped waves and a middle part. A sage cardigan is worn over a white boat-neck top, with small silver ball studs. Subtle welcoming closed-lip smile; no glasses.",
+    "poseKey": "yaw-right",
+    "pose": "Upright head-and-shoulders portrait, shoulders nearly frontal and head gently yawed 12 degrees toward image-right, eyes looking naturally toward the viewer. Neck vertical, horizontal eye line, ZERO sideways head roll and no leaning.",
+    "palette": {
+      "name": "sage",
+      "dark": "#80928b",
+      "light": "#e1ece7"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 73,
+    "id": "AGT-073",
+    "name": "承晖",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "East Asian man age27, youthful WIDE rounded-square face, noticeably broad full cheeks, soft squared jaw corners, rounded flat-bottomed chin. Warm medium-tan skin. Narrow deep-set brown monolid eyes, SHORT thick straight eyebrows, a broad gently rounded nose base, small calm closed-lip smile with NO teeth. NO resemblance to a narrow-chin pop-idol face. Neat very SHORT dark-brown brushed-back hair with low flat volume and fully exposed forehead, NO long fringe, NO wavy forelock, NO curly mop. Clean-shaven, no glasses. Pearl-gray lightweight soft blazer over plain white band-collar shirt. Fresh contemporary colleague, not aged, no wrinkles.",
+    "poseKey": "frontal",
+    "pose": "Upright frontal head-and-shoulders portrait, head facing the viewer, shoulders level, neck vertical and eye line horizontal. ZERO sideways head roll; no leaning. Natural direct gaze.",
+    "palette": {
+      "name": "pearl-gray",
+      "dark": "#728191",
+      "light": "#e5e9ef"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 74,
+    "id": "AGT-074",
+    "name": "宁越",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "26-year-old East Asian woman with a rounded heart-shaped face, warm ivory skin, normal-sized dark eyes, fine straight brows, a petite straight nose and a neat tapered chin. Her black hair forms a long low ponytail, with full airy bangs separated at the middle. A muted teal fine-knit sweater has a narrow crew neckline and subtle raglan seams. Tiny gold studs, serene closed-lip smile; no glasses.",
+    "poseKey": "shoulders-left",
+    "pose": "Upright head-and-shoulders portrait with the shoulder line turned 15 degrees toward image-left and the face returned toward the viewer. Head vertical, ZERO sideways head roll, level eye line and relaxed even shoulders. No leaning.",
+    "palette": {
+      "name": "teal",
+      "dark": "#627f8a",
+      "light": "#deedf0"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 75,
+    "id": "AGT-075",
+    "name": "谨初",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "24-year-old East Asian man with an elongated oval face, fair neutral skin, narrow dark-brown eyes, soft low-arched brows, a slender nose and softly defined cheekbones. His black hair is medium length with a side-swept fringe and ear-skimming ends. Thin silver half-rim eyeglasses; clean-shaven. A muted lilac sweater layers over a white shirt with a small spread collar. Thoughtful closed-lip expression.",
+    "poseKey": "shoulders-right",
+    "pose": "Upright head-and-shoulders portrait with the shoulder line turned 15 degrees toward image-right and the face returned toward the viewer. Head vertical, ZERO sideways head roll, level eye line and relaxed even shoulders. No leaning.",
+    "palette": {
+      "name": "lilac",
+      "dark": "#817187",
+      "light": "#ebe3ee"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 76,
+    "id": "AGT-076",
+    "name": "远音",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "28-year-old East Asian woman with a gently rectangular face, light golden skin, medium almond brown eyes, strong tapered eyebrows, a straight nose and a round-ended chin. Her dark hair is pulled into a small neat top bun, with a short soft side fringe. She wears a stone-colored collared blouse with a modest open neckline and tiny geometric stud earrings. Warm closed-lip smile; no glasses.",
+    "poseKey": "yaw-left",
+    "pose": "Upright head-and-shoulders portrait, shoulders nearly frontal and head gently yawed 12 degrees toward image-left, eyes looking naturally toward the viewer. Neck vertical, horizontal eye line, ZERO sideways head roll and no leaning.",
+    "palette": {
+      "name": "stone",
+      "dark": "#8a8583",
+      "light": "#e8eaed"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 77,
+    "id": "AGT-077",
+    "name": "怀瑾",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "23-year-old East Asian man with a rounded triangular face, light warm beige skin, wide-set almond brown eyes, short straight eyebrows, a small rounded nose and a soft broad jaw. His thick black hair forms a loose bowl-shaped crop with textured edges and ears partly visible. Clean-shaven. A slate-blue crew-neck knit over a pale shirt shows only the collar tips. Cheerful restrained tooth smile; no glasses.",
+    "poseKey": "yaw-right",
+    "pose": "Upright head-and-shoulders portrait, shoulders nearly frontal and head gently yawed 12 degrees toward image-right, eyes looking naturally toward the viewer. Neck vertical, horizontal eye line, ZERO sideways head roll and no leaning.",
+    "palette": {
+      "name": "slate-blue",
+      "dark": "#5b7087",
+      "light": "#dce8f2"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 78,
+    "id": "AGT-078",
+    "name": "溪桥",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "27-year-old East Asian woman with a narrow oval face, fair cool skin, long dark almond eyes, slim feathered brows, a straight narrow nose and a subtle chin cleft. A straight espresso-black lob reaches the collarbone with a precise side part and one side tucked back. Her sage tailored vest sits over an ivory round-neck blouse. Tiny silver hoops, composed closed-lip smile; no glasses.",
+    "poseKey": "frontal",
+    "pose": "Upright frontal head-and-shoulders portrait, head facing the viewer, shoulders level, neck vertical and eye line horizontal. ZERO sideways head roll; no leaning. Natural direct gaze.",
+    "palette": {
+      "name": "sage",
+      "dark": "#80928b",
+      "light": "#e1ece7"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 79,
+    "id": "AGT-079",
+    "name": "序白",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "28-year-old East Asian man with a soft pentagonal face, medium olive-beige skin, slightly hooded dark eyes, thick gently angled brows, a medium broad nose and pronounced rounded cheekbones. Short black curls cluster naturally over the forehead with neatly trimmed sides. Clean-shaven. He wears a pearl-gray open shawl-collar cardigan over a soft white crew-neck shirt. Calm friendly closed-lip smile; no glasses.",
+    "poseKey": "shoulders-left",
+    "pose": "Upright head-and-shoulders portrait with the shoulder line turned 15 degrees toward image-left and the face returned toward the viewer. Head vertical, ZERO sideways head roll, level eye line and relaxed even shoulders. No leaning.",
+    "palette": {
+      "name": "pearl-gray",
+      "dark": "#728191",
+      "light": "#e5e9ef"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 80,
+    "id": "AGT-080",
+    "name": "南乔",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "24-year-old East Asian woman with a small round face, porcelain beige skin, softly upturned brown eyes, fine arched brows, a petite rounded nose and a small chin. Her dark-brown hair is cut in a fluffy short bob with natural waves and a clear forehead. Slim dark-teal softened-square eyeglasses; a muted teal blouse has a small rounded collar. Bright small tooth smile and tiny stud earrings.",
+    "poseKey": "shoulders-right",
+    "pose": "Upright head-and-shoulders portrait with the shoulder line turned 15 degrees toward image-right and the face returned toward the viewer. Head vertical, ZERO sideways head roll, level eye line and relaxed even shoulders. No leaning.",
+    "palette": {
+      "name": "teal",
+      "dark": "#627f8a",
+      "light": "#deedf0"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 81,
+    "id": "AGT-081",
+    "name": "以恒",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "25-year-old East Asian man with a narrow square face, warm fair skin, dark monolid eyes, level full brows, a straight medium nose and a lightly pronounced jaw. His jet-black hair has a low side part and a smooth brushed-over top, ending cleanly above the ears. Clean-shaven. A muted lilac-gray blazer frames a white high crew-neck tee. Quiet, assured closed-lip smile; no glasses.",
+    "poseKey": "yaw-left",
+    "pose": "Upright head-and-shoulders portrait, shoulders nearly frontal and head gently yawed 12 degrees toward image-left, eyes looking naturally toward the viewer. Neck vertical, horizontal eye line, ZERO sideways head roll and no leaning.",
+    "palette": {
+      "name": "lilac",
+      "dark": "#817187",
+      "light": "#ebe3ee"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 82,
+    "id": "AGT-082",
+    "name": "清和",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "29-year-old East Asian woman with a long diamond-shaped face, light olive skin, medium almond dark eyes, gently angled brows, a long narrow nose and soft high cheekbones. Her black hair is in a low loose knot with a center part and two short face-framing pieces. A stone-gray knit top has a modest square neckline beneath a collarless jacket. Small gold studs, relaxed closed-lip smile; no glasses.",
+    "poseKey": "yaw-right",
+    "pose": "Upright head-and-shoulders portrait, shoulders nearly frontal and head gently yawed 12 degrees toward image-right, eyes looking naturally toward the viewer. Neck vertical, horizontal eye line, ZERO sideways head roll and no leaning.",
+    "palette": {
+      "name": "stone",
+      "dark": "#8a8583",
+      "light": "#e8eaed"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 83,
+    "id": "AGT-083",
+    "name": "晴岚",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "East Asian man age25, broad round-oval face with full youthful cheeks and a broad rounded chin, warm medium beige skin, relaxed narrow brown eyes, softly arched short eyebrows, gently wide short nose, medium fuller lips giving a bright small tooth smile. Dense very SHORT 10mm BLACK BUZZ CUT with even fine velvety texture across the head, hairline and entire forehead fully visible. No fringe, no side-swept front, no waves, no curls, no long strands, no quiff. This buzz haircut is absolutely essential for a distinct silhouette. Completely clean-shaven, no glasses. Slate-blue casual overshirt with large soft collar over cream fine-knit crewneck. Youthful 25 adult warmth, smooth matte illustrated skin no pores/wrinkles.",
+    "poseKey": "frontal",
+    "pose": "Upright frontal head-and-shoulders portrait, head facing the viewer, shoulders level, neck vertical and eye line horizontal. ZERO sideways head roll; no leaning. Natural direct gaze.",
+    "palette": {
+      "name": "slate-blue",
+      "dark": "#5b7087",
+      "light": "#dce8f2"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 84,
+    "id": "AGT-084",
+    "name": "望舒",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "23-year-old East Asian woman with a soft oval face, warm pale skin, normal-sized dark-brown eyes, natural straight brows, a slim low-bridge nose and smooth cheeks. Long near-black hair is straight with a side part and a single slim section tucked behind one ear. A sage short-sleeve cardigan with a round neckline is neatly buttoned. Delicate silver studs and a calm closed-lip smile; no glasses.",
+    "poseKey": "shoulders-left",
+    "pose": "Upright head-and-shoulders portrait with the shoulder line turned 15 degrees toward image-left and the face returned toward the viewer. Head vertical, ZERO sideways head roll, level eye line and relaxed even shoulders. No leaning.",
+    "palette": {
+      "name": "sage",
+      "dark": "#80928b",
+      "light": "#e1ece7"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 85,
+    "id": "AGT-085",
+    "name": "若衡",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "27-year-old South Asian man with a long oval face, medium warm-brown skin, deep-set dark-brown eyes, thick arched eyebrows, a strong straight nose and a rounded jaw. Dense black hair is short with soft waves pushed back from the forehead. Clean-shaven, wearing slender bronze round eyeglasses. A pearl-gray band-collar shirt under a charcoal knit vest gives a polished silhouette. Gentle closed-lip smile.",
+    "poseKey": "shoulders-right",
+    "pose": "Upright head-and-shoulders portrait with the shoulder line turned 15 degrees toward image-right and the face returned toward the viewer. Head vertical, ZERO sideways head roll, level eye line and relaxed even shoulders. No leaning.",
+    "palette": {
+      "name": "pearl-gray",
+      "dark": "#728191",
+      "light": "#e5e9ef"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 86,
+    "id": "AGT-086",
+    "name": "书临",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "25-year-old South Asian woman with a heart-shaped face, rich golden-brown skin, normal-sized almond dark eyes, full softly curved brows, a straight nose with a rounded tip and a delicate chin. Her thick dark hair falls in long loose waves with an off-center part. A muted teal collarless jacket frames an ivory round-neck blouse. Small gold hoops and a warm small tooth smile; no glasses.",
+    "poseKey": "yaw-left",
+    "pose": "Upright head-and-shoulders portrait, shoulders nearly frontal and head gently yawed 12 degrees toward image-left, eyes looking naturally toward the viewer. Neck vertical, horizontal eye line, ZERO sideways head roll and no leaning.",
+    "palette": {
+      "name": "teal",
+      "dark": "#627f8a",
+      "light": "#deedf0"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 87,
+    "id": "AGT-087",
+    "name": "沐言",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "24-year-old Black West African man with a broad oval face, deep brown skin, normal-sized dark-brown eyes, defined straight eyebrows, a wide rounded nose and a soft square jaw. His tightly coiled black hair is cut into a compact rounded high top with tapered sides. Clean-shaven. He wears a dusty lilac crew-neck knit and a stone open overshirt. Relaxed closed-lip smile; no glasses.",
+    "poseKey": "yaw-right",
+    "pose": "Upright head-and-shoulders portrait, shoulders nearly frontal and head gently yawed 12 degrees toward image-right, eyes looking naturally toward the viewer. Neck vertical, horizontal eye line, ZERO sideways head roll and no leaning.",
+    "palette": {
+      "name": "lilac",
+      "dark": "#817187",
+      "light": "#ebe3ee"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 88,
+    "id": "AGT-088",
+    "name": "亦舟",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "28-year-old Black East African woman with a long elegant oval face, deep warm-brown skin, almond dark eyes, softly arched eyebrows, a slim straight nose and pronounced smooth cheekbones. Her natural coiled hair forms a short rounded halo with a crisp ear-level silhouette. A stone-gray V-neck cardigan layers over an ivory high-neck shell. Small silver disk earrings and a confident closed-lip smile; no glasses.",
+    "poseKey": "frontal",
+    "pose": "Upright frontal head-and-shoulders portrait, head facing the viewer, shoulders level, neck vertical and eye line horizontal. ZERO sideways head roll; no leaning. Natural direct gaze.",
+    "palette": {
+      "name": "stone",
+      "dark": "#8a8583",
+      "light": "#e8eaed"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 89,
+    "id": "AGT-089",
+    "name": "栩然",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "26-year-old Mediterranean man with a gently rectangular face, light olive skin, hazel almond eyes, dense dark eyebrows, a subtly aquiline nose and a rounded strong chin. Short dark chestnut curls form a loose textured top above soft scissor-cut sides. Clean-shaven. A slate-blue spread-collar shirt is open one button at the neck. His natural small tooth smile feels easy and calm; no glasses.",
+    "poseKey": "shoulders-left",
+    "pose": "Upright head-and-shoulders portrait with the shoulder line turned 15 degrees toward image-left and the face returned toward the viewer. Head vertical, ZERO sideways head roll, level eye line and relaxed even shoulders. No leaning.",
+    "palette": {
+      "name": "slate-blue",
+      "dark": "#5b7087",
+      "light": "#dce8f2"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 90,
+    "id": "AGT-090",
+    "name": "语桐",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "24-year-old Mediterranean woman with an oval face, warm olive skin, normal-sized brown eyes, strong low-arched brows, a straight prominent nose and full cheeks. Her dark espresso hair is cut into a chin-length wavy bob with a side part. Transparent olive-gray softened-rectangle eyeglasses, small gold studs and a sage boat-neck knit create a distinct silhouette. Calm closed-lip smile.",
+    "poseKey": "shoulders-right",
+    "pose": "Upright head-and-shoulders portrait with the shoulder line turned 15 degrees toward image-right and the face returned toward the viewer. Head vertical, ZERO sideways head roll, level eye line and relaxed even shoulders. No leaning.",
+    "palette": {
+      "name": "sage",
+      "dark": "#80928b",
+      "light": "#e1ece7"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 91,
+    "id": "AGT-091",
+    "name": "泊宁",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "29-year-old Latino man with a softly square face, medium bronze skin, normal-sized dark-brown eyes, straight thick brows, a broad straight nose and a rounded chin. Dense dark-brown hair is neatly brushed to one side with a low wave and naturally full sides. Clean-shaven. A pearl-gray soft blazer frames a white knit polo with a short open placket. Friendly small tooth smile; no glasses.",
+    "poseKey": "yaw-left",
+    "pose": "Upright head-and-shoulders portrait, shoulders nearly frontal and head gently yawed 12 degrees toward image-left, eyes looking naturally toward the viewer. Neck vertical, horizontal eye line, ZERO sideways head roll and no leaning.",
+    "palette": {
+      "name": "pearl-gray",
+      "dark": "#728191",
+      "light": "#e5e9ef"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 92,
+    "id": "AGT-092",
+    "name": "和颂",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "23-year-old Latina woman with a rounded diamond face, golden tan skin, slightly hooded hazel eyes, softly angled brows, a small broad-tipped nose and smooth high cheekbones. Her dark-brown curls form a shoulder-length layered bob with a side part. A muted teal button-front cardigan covers a cream scoop-neck top. Small silver hoops and a gentle closed-lip smile; no glasses.",
+    "poseKey": "yaw-right",
+    "pose": "Upright head-and-shoulders portrait, shoulders nearly frontal and head gently yawed 12 degrees toward image-right, eyes looking naturally toward the viewer. Neck vertical, horizontal eye line, ZERO sideways head roll and no leaning.",
+    "palette": {
+      "name": "teal",
+      "dark": "#627f8a",
+      "light": "#deedf0"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 93,
+    "id": "AGT-093",
+    "name": "昭宁",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "25-year-old Arab man with a long oval face, warm light-brown skin, deep brown almond eyes, thick gently curved eyebrows, a prominent straight nose and a tapered rounded jaw. Short black hair is swept upward and back in a soft low quiff with trimmed sides. Clean-shaven. He wears a lilac-gray collarless overshirt over an ivory crew-neck shirt. Calm attentive closed-lip expression; no glasses.",
+    "poseKey": "frontal",
+    "pose": "Upright frontal head-and-shoulders portrait, head facing the viewer, shoulders level, neck vertical and eye line horizontal. ZERO sideways head roll; no leaning. Natural direct gaze.",
+    "palette": {
+      "name": "lilac",
+      "dark": "#817187",
+      "light": "#ebe3ee"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 94,
+    "id": "AGT-094",
+    "name": "景初",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "27-year-old Arab woman with a softly square face, warm olive skin, dark almond eyes, long gently arched brows, a medium straight nose and a softly rounded chin. Her dark-brown hair is gathered into a smooth low ponytail with a deep side part. A stone blazer frames a modest cream mock-neck knit; tiny gold ball studs. Warm small tooth smile; no glasses.",
+    "poseKey": "shoulders-left",
+    "pose": "Upright head-and-shoulders portrait with the shoulder line turned 15 degrees toward image-left and the face returned toward the viewer. Head vertical, ZERO sideways head roll, level eye line and relaxed even shoulders. No leaning.",
+    "palette": {
+      "name": "stone",
+      "dark": "#8a8583",
+      "light": "#e8eaed"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 95,
+    "id": "AGT-095",
+    "name": "维清",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "28-year-old Northern European man with a long softly angular face, fair neutral skin, normal-sized gray-blue eyes, straight light-brown brows, a straight narrow nose and a rounded prominent chin. Short sandy-blond hair has a side part and a light wave over the forehead. Clean-shaven, with slim navy oval eyeglasses. A slate-blue crew-neck sweater is layered over a white small-collar shirt. Reserved closed-lip smile.",
+    "poseKey": "shoulders-right",
+    "pose": "Upright head-and-shoulders portrait with the shoulder line turned 15 degrees toward image-right and the face returned toward the viewer. Head vertical, ZERO sideways head roll, level eye line and relaxed even shoulders. No leaning.",
+    "palette": {
+      "name": "slate-blue",
+      "dark": "#5b7087",
+      "light": "#dce8f2"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 96,
+    "id": "AGT-096",
+    "name": "云岫",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "24-year-old Northern European woman with a round-to-oval face, fair peach skin with a few delicate natural freckles, normal-sized gray-green eyes, softly curved light brows, a short straight nose and full cheeks. Her copper-auburn hair is cut in a textured ear-length pixie with a long side fringe. A sage round-neck jacket and cream top frame small silver studs. Cheerful small tooth smile; no glasses.",
+    "poseKey": "yaw-left",
+    "pose": "Upright head-and-shoulders portrait, shoulders nearly frontal and head gently yawed 12 degrees toward image-left, eyes looking naturally toward the viewer. Neck vertical, horizontal eye line, ZERO sideways head roll and no leaning.",
+    "palette": {
+      "name": "sage",
+      "dark": "#80928b",
+      "light": "#e1ece7"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 97,
+    "id": "AGT-097",
+    "name": "安序",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "23-year-old Southeast Asian man with a compact square face, warm medium-tan skin, dark almond eyes, straight fine eyebrows, a medium-width rounded nose and a soft jawline. Straight black hair forms a short textured crop with a subtly off-center fringe and softly faded temples. Clean-shaven. He wears a pearl-gray short-sleeve knit polo with a clean two-button neckline. Calm closed-lip smile; no glasses.",
+    "poseKey": "yaw-right",
+    "pose": "Upright head-and-shoulders portrait, shoulders nearly frontal and head gently yawed 12 degrees toward image-right, eyes looking naturally toward the viewer. Neck vertical, horizontal eye line, ZERO sideways head roll and no leaning.",
+    "palette": {
+      "name": "pearl-gray",
+      "dark": "#728191",
+      "light": "#e5e9ef"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 98,
+    "id": "AGT-098",
+    "name": "思齐",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "26-year-old Southeast Asian woman with a rounded heart-shaped face, golden medium-brown skin, dark softly hooded eyes, straight tapered brows, a petite rounded nose and a neat chin. Long black hair is loosely tied into a low side ponytail with a smooth middle part. A teal collarless blouse has a modest high V opening; tiny pearl studs. Warm relaxed closed-lip smile; no glasses.",
+    "poseKey": "frontal",
+    "pose": "Upright frontal head-and-shoulders portrait, head facing the viewer, shoulders level, neck vertical and eye line horizontal. ZERO sideways head roll; no leaning. Natural direct gaze.",
+    "palette": {
+      "name": "teal",
+      "dark": "#627f8a",
+      "light": "#deedf0"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 99,
+    "id": "AGT-099",
+    "name": "容与",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "27-year-old Afro-Latino man with a broad diamond-shaped face, medium-deep brown skin, warm brown almond eyes, thick level brows, a broad straight nose and full sculpted cheeks. Short tight dark curls have a rounded top and neatly trimmed sides without a hard shaved line. Clean-shaven. A lilac fine-knit cardigan is worn over an ivory high crew-neck tee. Open small tooth smile; no glasses.",
+    "poseKey": "shoulders-left",
+    "pose": "Upright head-and-shoulders portrait with the shoulder line turned 15 degrees toward image-left and the face returned toward the viewer. Head vertical, ZERO sideways head roll, level eye line and relaxed even shoulders. No leaning.",
+    "palette": {
+      "name": "lilac",
+      "dark": "#817187",
+      "light": "#ebe3ee"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 100,
+    "id": "AGT-100",
+    "name": "予川",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "25-year-old Afro-Caribbean woman with an oval face, deep golden-brown skin, normal-sized dark-brown eyes, gently arched full brows, a rounded broad nose and a softly defined chin. Her hair is arranged in neat medium-width braids gathered into a low bun, with clean center-parted front sections. Thin warm-tortoiseshell cat-eye eyeglasses, a stone collared blouse and tiny gold studs. Quiet closed-lip smile.",
+    "poseKey": "shoulders-right",
+    "pose": "Upright head-and-shoulders portrait with the shoulder line turned 15 degrees toward image-right and the face returned toward the viewer. Head vertical, ZERO sideways head roll, level eye line and relaxed even shoulders. No leaning.",
+    "palette": {
+      "name": "stone",
+      "dark": "#8a8583",
+      "light": "#e8eaed"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 101,
+    "id": "AGT-101",
+    "name": "澄心",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "29-year-old multiracial man with a narrow oval face, light caramel skin, normal-sized dark hazel eyes, gently angled medium-brown brows, a medium straight nose and a softly pointed chin. His dark chestnut hair falls in loose short curls with a naturally uneven forelock. Clean-shaven. A slate-blue open-lapel cardigan frames a cream band-collar shirt. Relaxed friendly closed-lip smile; no glasses.",
+    "poseKey": "yaw-left",
+    "pose": "Upright head-and-shoulders portrait, shoulders nearly frontal and head gently yawed 12 degrees toward image-left, eyes looking naturally toward the viewer. Neck vertical, horizontal eye line, ZERO sideways head roll and no leaning.",
+    "palette": {
+      "name": "slate-blue",
+      "dark": "#5b7087",
+      "light": "#dce8f2"
+    },
+    "identityReference": null
+  },
+  {
+    "ordinal": 102,
+    "id": "AGT-102",
+    "name": "知微",
+    "job": "待分配岗位",
+    "count": null,
+    "deliver": "待岗位配置后确定",
+    "plane": "扩展成员",
+    "domain": "待分配",
+    "appearance": "28-year-old Pacific Islander woman with a broad oval face, warm medium-brown skin, normal-sized almond dark eyes, full straight brows, a softly rounded wide nose and smooth generous cheeks. Thick black hair falls in long large waves from a clean side part, with one ear visible. A sage blazer frames an ivory shallow scoop-neck blouse. Small silver hoops and a bright small tooth smile; no glasses.",
+    "poseKey": "yaw-right",
+    "pose": "Upright head-and-shoulders portrait, shoulders nearly frontal and head gently yawed 12 degrees toward image-right, eyes looking naturally toward the viewer. Neck vertical, horizontal eye line, ZERO sideways head roll and no leaning.",
+    "palette": {
+      "name": "sage",
+      "dark": "#80928b",
+      "light": "#e1ece7"
+    },
+    "identityReference": null
   }
 ]
